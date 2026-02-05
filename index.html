@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>HTML5 — Семантическая разметка</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Учебный сайт по HTML5</h1>
+    <p>Семантические элементы и структура страницы</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Главная</a></li>
+      <li><a href="#">Статьи</a></li>
+      <li><a href="#">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>О HTML5</h2>
+      <p>HTML5 — современный стандарт разметки веб-страниц.</p>
+    </section>
+
+    <section>
+      <h2>Статьи</h2>
+
+      <article>
+        <header>
+          <h3>Семантические теги</h3>
+        </header>
+
+        <p>
+          Семантические теги делают код более понятным
+          для браузеров и поисковых систем.
+        </p>
+
+        <figure>
+          <img src="media/weather-effects-composition.jpg" alt="Пример семантической структуры" width="300">
+          <figcaption>дождь</figcaption>
+        </figure>
+
+        <footer>
+          <p>Автор: Линьков Максим</p>
+        </footer>
+      </article>
+
+    </section>
+
+    <aside>
+      <h3>Полезные ссылки</h3>
+      <ul>
+        <li><a href="#">MDN Web Docs</a></li>
+        <li><a href="#">W3C</a></li>
+      </ul>
+    </aside>
+
+    <section>
+      <h2>Мультимедиа</h2>
+
+      <h3>Аудио</h3>
+      <audio controls>
+        <source src="media/d181d0bbd0b0d0b1d18bd0b9-d0b4d0bed0b6d0b4d18c.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает audio.
+      </audio>
+
+      <h3>Видео</h3>
+      <video controls width="400" poster="poster.jpg">
+        <source src="media/856967-hd_1920_1080_25fps.mp4" type="video/mp4">
+        Ваш браузер не поддерживает video.
+      </video>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>проект теги HTML5</p>
+  </footer>
+
+</body>
+
+</html>
